@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="22" fill="#060a14"/>
+  <circle cx="24" cy="28" r="2" fill="#bae6fd" opacity="0.8"/>
+  <circle cx="102" cy="24" r="1.5" fill="#fef08a" opacity="0.8"/>
+  <circle cx="96" cy="102" r="2" fill="#ffffff" opacity="0.6"/>
+  <circle cx="22" cy="96" r="1.5" fill="#38bdf8" opacity="0.7"/>
+  <!-- Engine plumes -->
+  <polygon points="24,44 6,50 24,56" fill="#38bdf8" opacity="0.85"/>
+  <polygon points="24,72 6,78 24,84" fill="#38bdf8" opacity="0.85"/>
+  <!-- Hull -->
+  <path d="M24 38 L86 38 L112 54 L112 74 L86 90 L24 90 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Spine corridor -->
+  <rect x="34" y="60" width="60" height="8" rx="3" fill="#0b1220" stroke="#38bdf8" stroke-width="1.5"/>
+  <!-- Reactor & Hydro accents -->
+  <circle cx="48" cy="49" r="5" fill="#facc15"/>
+  <rect x="62" y="44" width="16" height="10" rx="2" fill="#4ade80"/>
+  <rect x="40" y="74" width="16" height="10" rx="2" fill="#22d3ee"/>
+  <rect x="64" y="74" width="16" height="10" rx="2" fill="#c084fc"/>
+  <!-- Bridge viewport -->
+  <rect x="98" y="56" width="8" height="16" rx="2" fill="#7dd3fc"/>
+</svg>

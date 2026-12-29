@@ -1,0 +1,60 @@
+========================================================================
+UZAYDA HAYATTA KAL 2D (KSG AEGIS-IV) — macOS PLAYTEST KURULUMU
+Sürüm: v1.1.0-2D  |  Mimari: macOS Universal (Apple Silicon + Intel)
+========================================================================
+
+1. KURULUM
+----------
+- İndirdiğiniz "SpaceshipSurvival2D-v1.1.0-macos-universal.zip" dosyasını
+  çift tıklayarak açın.
+- Çıkan "SpaceshipSurvival2D.app" uygulamasını isterseniz doğrudan bu
+  klasörde bırakabilir ya da "Uygulamalar" (Applications) klasörüne
+  taşıyabilirsiniz.
+
+2. İMZASIZ / KARANTİNA UYARISI (GATEKEEPER) — ÇOK ÖNEMLİ
+---------------------------------------------------------
+Bu playtest sürümü Apple Developer ID ile İMZALANMAMIŞTIR. İnternetten
+indirilen imzasız .app dosyalarında macOS şu uyarılardan birini verir:
+  * "SpaceshipSurvival2D.app doğrulayamadı / hasar görmüş"
+  * "Tanımlanamayan geliştirici tarafından oluşturulduğu için açılamıyor"
+
+Çözüm A — En Hızlı (Tek Tık Script):
+  Klasördeki "karantinayi_kaldir_ve_baslat.command" dosyasına sağ tıklayıp
+  "Aç" (Open) deyin. (Gerekirse çıkan pencerede tekrar "Aç"a tıklayın.)
+
+Çözüm B — Terminal ile Manuel Karantina Kaldırma (Önerilen):
+  1) Terminal uygulamasını açın.
+  2) Aşağıdaki komutu yazın (sonunda bir boşluk bırakın), ardından
+     SpaceshipSurvival2D.app dosyasını Terminal penceresine sürükleyip
+     Enter'a basın:
+       xattr -dr com.apple.quarantine /yol/SpaceshipSurvival2D.app
+  3) Artık SpaceshipSurvival2D.app'e normal çift tıklayarak açabilirsiniz.
+
+Çözüm C — Sistem Ayarları (macOS Ventura / Sonoma / Sequoia):
+  1) Uygulamaya bir kez çift tıklayıp uyarıyı "Bitti / Tamam" ile kapatın.
+  2) Sistem Ayarları -> Gizlilik ve Güvenlik (Privacy & Security) ekranına
+     girip en aşağı kaydırın.
+  3) "SpaceshipSurvival2D.app engellendi" satırının yanındaki
+     "Yine de Aç" (Open Anyway) butonuna tıklayın ve şifrenizi girin.
+
+3. KAYIT (SAVE), AYAR VE LOG KLASÖRÜ
+------------------------------------
+Oyun kayıtları ve log dosyaları şu klasörde tutulur:
+  ~/Library/Application Support/Godot/app_userdata/Uzayda Hayatta Kal 2D/
+
+Finder'da hızlı açmak için: Cmd + Shift + G tuşlarına basın, yukarıdaki
+yolu yapıştırıp Enter'a basın.
+  - spaceship_survival_2d_save.json      (Ana oyun kaydı)
+  - spaceship_survival_2d_save.json.bak  (Yedek kayıt)
+  - settings.json                        (Ekran / dil / Auto-Pause ayarı)
+  - logs/godot.log                       (Oyun çalışma günlüğü)
+
+4. BİLİNEN NOTLAR
+-----------------
+- Ses ve harici görseller bu playtest sürümünde bilinçli olarak kapalıdır.
+- Trackpad üzerinde iki parmakla kıstırma (pinch) yakınlaştırma,
+  iki parmak kaydırma ise kamerayı hareket ettirir.
+- Bütünlük kontrolü için Terminal'de:
+    shasum -a 256 -c SHA256SUMS.txt
+
+Detaylı kontroller ve geri bildirim formu için: PLAYTEST_REHBERI.md

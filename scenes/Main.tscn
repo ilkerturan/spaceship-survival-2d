@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/Core/SimulationManager.cs" id="1_sim"]
+[ext_resource type="Script" path="res://scripts/World/ShipWorld.cs" id="2_world"]
+[ext_resource type="Script" path="res://scripts/World/CameraController.cs" id="3_cam"]
+[ext_resource type="Script" path="res://scripts/UI/GameHud.cs" id="4_hud"]
+
+[node name="Main" type="Node2D"]
+
+[node name="SimulationManager" type="Node" parent="."]
+script = ExtResource("1_sim")
+
+[node name="ShipWorld" type="Node2D" parent="."]
+script = ExtResource("2_world")
+SimulationPath = NodePath("../SimulationManager")
+CameraPath = NodePath("../CameraController")
+
+[node name="CameraController" type="Camera2D" parent="."]
+script = ExtResource("3_cam")
+SimulationPath = NodePath("../SimulationManager")
+
+[node name="HudLayer" type="CanvasLayer" parent="."]
+layer = 10
+script = ExtResource("4_hud")
+SimulationPath = NodePath("../SimulationManager")
+WorldPath = NodePath("../ShipWorld")
+CameraPath = NodePath("../CameraController")

@@ -1,0 +1,15 @@
+keys,tr,en
+app.title,UZAYDA HAYATTA KAL — 2D,SPACESHIP SURVIVAL — 2D
+app.subtitle,RimWorld tarzı tepeden görünüşlü koloni gemisi simülasyonu,RimWorld-style top-down colony starship simulation
+menu.continue,Kaldığım Yerden Devam Et,Continue Saved Voyage
+menu.new_game,Yeni Sefer Başlat,Start New Voyage
+menu.settings,Ayarlar,Settings
+hud.build,İnşa Et,Build
+hud.crew,Mürettebat,Crew
+hud.tech,Teknoloji,Research
+hud.radar,Radar,Radar
+hud.shuttle,Mekik,Shuttle
+hud.feed,SİSTEM GÜNLÜĞÜ & OLAYLAR,SHIP LOG & INCIDENTS
+settings.title,AYARLAR & STEAM HAZIRLIK,SETTINGS & PLATFORM
+end.won,YENİ DÜNYA'YA ULAŞILDI!,NEW EARTH REACHED!
+end.lost,GÖREV BAŞARISIZ,MISSION FAILED

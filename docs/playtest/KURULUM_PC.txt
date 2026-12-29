@@ -1,0 +1,54 @@
+========================================================================
+UZAYDA HAYATTA KAL 2D (KSG AEGIS-IV) — WINDOWS (PC) PLAYTEST KURULUMU
+Sürüm: v1.1.0-2D  |  Mimari: Windows 64-bit (x86_64)  |  Standalone
+========================================================================
+
+1. KURULUM (TEMİZ MAKİNE)
+-------------------------
+- İndirdiğiniz "SpaceshipSurvival2D-v1.1.0-win-x64.zip" dosyasına sağ
+  tıklayıp "Tümünü Ayıkla..." (Extract All) diyerek YENİ bir klasöre
+  çıkarın (örnek: C:\Oyunlar\SpaceshipSurvival2D\).
+- ÖNEMLİ: Yalnızca .exe dosyasını ZIP içinden sürüklemeyin!
+  Aşağıdaki dosya ve klasörlerin AYNI dizinde olması şarttır:
+    * SpaceshipSurvival2D.exe
+    * SpaceshipSurvival2D.pck
+    * data_SpaceshipSurvival2D_windows_x86_64\  (.NET çalışma dosyaları)
+
+2. ÇALIŞTIRMA & WINDOWS SMARTSCREEN UYARISI
+-------------------------------------------
+- Normal başlatmak için: "SpaceshipSurvival2D.exe" dosyasına çift tıklayın.
+- Sorun/çökme logunu doğrudan klasöre yazarak başlatmak için:
+  "calistir_loglu.bat" dosyasına çift tıklayın (aynı klasörde
+  "playtest_log.txt" dosyasını oluşturur).
+
+- Bu playtest sürümü henüz kod sertifikası ile İMZASIZ olduğu için
+  Windows Defender SmartScreen "Windows kişisel bilgisayarınızı korudu"
+  uyarısı gösterebilir:
+    1) Uyarı penceresinde "Ek bilgi" (More info) bağlantısına tıklayın.
+    2) Altta açılan "Yine de çalıştır" (Run anyway) butonuna tıklayın.
+- (İsteğe bağlı bütünlük kontrolü: PowerShell'de
+   "Get-FileHash SpaceshipSurvival2D-v1.1.0-win-x64.zip -Algorithm SHA256"
+   çıktısını SHA256SUMS.txt ile karşılaştırabilirsiniz.)
+
+3. KAYIT (SAVE), AYAR VE LOG KLASÖRÜ
+------------------------------------
+Oyun kayıtlarınızı ve loglarını otomatik olarak şu klasörde saklar:
+  %APPDATA%\Godot\app_userdata\Uzayda Hayatta Kal 2D\
+
+Bu klasöre hızlı ulaşmak için Win + R tuşlarına basıp yukarıdaki yolu
+yapıştırıp Enter'a basın. İçindeki dosyalar:
+  - spaceship_survival_2d_save.json      (Ana oyun kaydı)
+  - spaceship_survival_2d_save.json.bak  (Otomatik yedek kayıt)
+  - settings.json                        (Ekran / dil / Auto-Pause ayarı)
+  - logs\godot.log                       (Oyun çalışma günlüğü)
+
+4. BİLİNEN NOTLAR & SORUN GİDERME
+---------------------------------
+- Ses ve harici görseller bu playtest sürümünde bilinçli olarak kapalıdır.
+- Pencere çok küçük veya büyük görünürse: Ayarlar -> Arayüz Ölçeği (%85-%130)
+  veya Pencere / Çerçevesiz Tam Ekran seçeneğini kullanın.
+- Açılışta grafik hatası alırsanız GPU sürücünüzün güncel olduğundan emin olun
+  (oyun OpenGL 3.3 / GL Compatibility kullanır) ve logs\godot.log dosyasını
+  bize iletin.
+
+Detaylı kontroller ve geri bildirim formu için: PLAYTEST_REHBERI.md

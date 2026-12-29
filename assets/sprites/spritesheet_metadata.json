@@ -1,0 +1,37 @@
+{
+  "sheets": {
+    "crew_spritesheet_4x6": {
+      "file": "res://assets/sprites/crew_spritesheet_4x6.png",
+      "width": 1024,
+      "height": 1536,
+      "columns": 4,
+      "rows": 6,
+      "cellSize": [256, 256],
+      "anchor": [128, 242],
+      "directions": ["front", "left", "right", "back"],
+      "variants": [
+        "command_crew",
+        "engineer_crew",
+        "medic_crew",
+        "cryosleep_colonist",
+        "newly_awakened_colonist",
+        "eva_security_crew"
+      ]
+    },
+    "crew_modular_parts_4x4": {
+      "file": "res://assets/sprites/crew_modular_parts_4x4.png",
+      "width": 1024,
+      "height": 1024,
+      "columns": 4,
+      "rows": 4,
+      "cellSize": [256, 256],
+      "anchor": [128, 128],
+      "rows_layout": {
+        "row_0": ["head_base_front", "head_base_left", "head_base_right", "head_base_back"],
+        "row_1": ["torso_base_front", "torso_base_left", "torso_base_right", "torso_base_back"],
+        "row_2": ["headgear_command_cap", "headgear_welding_goggles", "headgear_cryo_mask", "headgear_eva_helmet"],
+        "row_3": ["outfit_command_tunic", "outfit_engineer_harness", "outfit_medic_coat", "outfit_awakened_foil_wrap"]
+      }
+    }
+  }
+}

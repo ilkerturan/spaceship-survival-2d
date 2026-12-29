@@ -1,0 +1,23 @@
+# Godot 4+ caches
+.godot/
+
+# Raw unoptimized source artwork backups (excluded from git & Steam builds)
+assets_raw/
+
+# Packaged release artifacts
+builds/
+
+# Local Steam testing file (never ship inside depot)
+steam_appid.txt
+
+# C# / .NET build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
